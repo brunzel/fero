@@ -20,4 +20,8 @@ You need a current browser with WebGL 2 (Chrome, Edge, Firefox or Safari), ideal
 
 Saved games are stored in your browser. To keep one safe, open the menu (Esc) and save it as a file.
 
+## Playing together
+
+Fero also has a multiplayer mode in which everybody builds the same factory. It needs a separate server program that runs on a computer on your own network. This program is not publicly available yet, so the version here is for single player.
+
 The game includes [three.js](https://threejs.org) (MIT License, full text in `index.html`).
