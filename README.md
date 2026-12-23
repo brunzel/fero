@@ -1,11 +1,13 @@
-# Fero – Fabrik auf Vesna
+# Fero – A factory on Vesna
 
-**Spielen: https://brunzel.github.io/fero/**
+**Play: https://brunzel.github.io/fero/**
 
-Fero ist ein Fabrik-Aufbauspiel im Browser. Dein Industrieroboter ist auf dem Planeten Vesna gestrandet. Du förderst Erz, verlegst Förderbänder, automatisierst die Fertigung und baust eine Fabrik, die bis in den Orbit reicht.
+Fero is a factory-building game that runs in your browser. Your industrial robot is stranded on the planet Vesna. Mine ore, lay conveyor belts, automate production and build a factory that reaches all the way to orbit.
 
-Nötig ist ein aktueller Browser mit WebGL 2 (Chrome, Edge, Firefox oder Safari) und am besten Maus und Tastatur. Das Spiel ist eine einzige Datei, `index.html`. Sie läuft auch heruntergeladen per Doppelklick, ohne Internet.
+The name is on the robot's nameplate: **F**actory **E**ngineer, **R**esources to **O**rbit.
 
-Spielstände liegen im Browser. Wer sie sicher aufbewahren will, nutzt im Menü (Esc) „Als Datei sichern“.
+You need a current browser with WebGL 2 (Chrome, Edge, Firefox or Safari), ideally with a mouse and keyboard. The whole game is a single file, `index.html`. You can also download it and open it with a double-click, no internet connection required.
 
-Das Spiel enthält [three.js](https://threejs.org) (MIT-Lizenz, Text in `index.html`).
+Saved games are stored in your browser. To keep one safe, open the menu (Esc) and save it as a file.
+
+The game includes [three.js](https://threejs.org) (MIT License, full text in `index.html`).
