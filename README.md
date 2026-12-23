@@ -15,6 +15,9 @@ The game is available in **English and German**. It starts in German if your bro
 | ![A factory with belts, furnaces and assemblers](screenshots/factory.jpg)<br>Belts, furnaces and assemblers | ![Rows of assemblers supplied by drones](screenshots/drones.jpg)<br>A large factory supplied by drones |
 | ![Window of an assembler with its rates per second](screenshots/assembler.jpg)<br>Every machine shows what it makes per second | ![Research tree](screenshots/research.jpg)<br>The research tree |
 | ![Forest at a lake in autumn](screenshots/autumn.jpg)<br>Autumn … | ![The same place in winter](screenshots/winter.jpg)<br>… and winter at the same lake |
+| ![Production chain in the wiki](screenshots/wiki.jpg)<br>The wiki with a production chain | |
+
+New to the game? Press I for the built-in **wiki**. It says what every item, building and technology is good for and calculates how many machines and raw materials a production needs. 15 short guides cover topics such as belts, power, oil and trains.
 
 You need a current browser with WebGL 2 (Chrome, Edge, Firefox or Safari), ideally with a mouse and keyboard. The whole game is a single file, `index.html`. You can also download it and open it with a double-click, no internet connection required.
 
