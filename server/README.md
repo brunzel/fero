@@ -15,7 +15,7 @@ Just trying it out? Download the program for your system from the [latest releas
 
 ## First steps
 
-1. Open the dashboard: `http://localhost:5170` on the server's computer.
+1. Open the dashboard: `http://localhost:5170` on the server's computer. For each world it shows a map of the main factory and statistics, renewed with every save.
 2. Create a server. It gets its own world and port, the first one is 5179.
 3. Everybody opens `http://<address of the computer>:5179` and joins. On most networks `http://fero.local:5179` works too.
 
