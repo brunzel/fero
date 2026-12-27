@@ -1,6 +1,6 @@
 # Fero – A factory on Vesna
 
-**Play: https://brunzel.github.io/fero/** · [What is new in v2](https://github.com/brunzel/fero/releases/tag/v2)
+**Play: https://brunzel.github.io/fero/** · [What is new](https://github.com/brunzel/fero/releases/latest) · [Server for playing together](server/README.md)
 
 [![Title page of Fero with a small factory in the background](screenshots/title.jpg)](https://brunzel.github.io/fero/)
 
@@ -32,6 +32,6 @@ The name is on the robot's nameplate: **F**actory **E**ngineer, **R**esources to
 - **Language:** English and German, switch at the top right of the title page.
 - **Help:** press I for the wiki, which explains every item, building and technology. The controls are under Esc → Help.
 - **Saved games** are stored in your browser. To keep one safe, open the menu (Esc) and choose "Save as file".
-- **Multiplayer** needs a separate server program that is not publicly available. This version is for single player.
+- **Multiplayer:** 2 to 8 people build one factory together. One computer runs the [server](server/README.md) (Windows, macOS, Linux), everybody else only needs a browser.
 
 The game includes [three.js](https://threejs.org) (MIT License, full text in `index.html`).

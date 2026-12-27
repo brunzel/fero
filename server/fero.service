@@ -1,0 +1,27 @@
+[Unit]
+Description=Fero game servers and dashboard
+Documentation=https://github.com/brunzel/fero/tree/main/server
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=fero
+Group=fero
+StateDirectory=fero
+StateDirectoryMode=0750
+WorkingDirectory=/var/lib/fero
+EnvironmentFile=-/etc/default/fero
+ExecStart=/usr/bin/fero-server --dashboard $FERO_OPTIONS
+# The dashboard stops its servers itself and waits until every world is saved
+KillMode=mixed
+TimeoutStopSec=120
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+
+[Install]
+WantedBy=multi-user.target
