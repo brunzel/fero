@@ -45,7 +45,8 @@ The dashboard manages several worlds, invites people with a link or QR code and 
 
 ## Good to know
 
-- **Browser:** a current Chrome, Edge, Firefox or Safari with WebGL 2, ideally with a mouse and keyboard.
+- **Browser:** a current Chrome, Edge, Firefox or Safari with WebGL 2, on a computer, tablet or phone. A gamepad works too.
+- **Touch:** drag to walk, tap to use, hold to mine. When building, a tap shows a preview, ✓ builds it and ⟳ turns it.
 - **Offline:** the whole game is one file. Download [`index.html`](https://github.com/brunzel/fero/raw/main/index.html) and open it with a double-click.
 - **Language:** English and German, switch at the top right of the title page.
 - **Help:** press I for the wiki, which explains every item, building and technology. The controls are under Esc → Help.
