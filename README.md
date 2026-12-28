@@ -6,8 +6,6 @@
 
 Fero is a factory-building game that runs in your browser. Your industrial robot is stranded on the planet Vesna. Mine ore, lay conveyor belts, automate production and build your way into orbit. From there, ships take you to an asteroid belt and four more worlds.
 
-The name is on the robot's nameplate: **F**actory **E**ngineer, **R**esources to **O**rbit.
-
 ## Vesna
 
 | | |
