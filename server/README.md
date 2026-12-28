@@ -52,6 +52,10 @@ People who have played on the server before can still get in, with one exception
 
 **Lost a device?** "Sign out devices" on the admin page locks all devices of that person. Their Fero stays, a new access link brings them back.
 
+## Going back
+
+The admin page lists the last 10 saves of a world under "Latest saved games". "Restore" saves the current state first, then everybody continues from the chosen save by themselves.
+
 ## Updates
 
 The dashboard looks for a new version every six hours and shows a note. **Nothing is installed until you click "Update".** Players are told in advance and come back by themselves.
