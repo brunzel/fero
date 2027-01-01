@@ -3,6 +3,9 @@ Description=Fero game servers and dashboard
 Documentation=https://github.com/brunzel/fero/tree/main/server
 After=network-online.target
 Wants=network-online.target
+# Port in use, unreadable list: keep trying for about a minute, then give up
+StartLimitIntervalSec=300
+StartLimitBurst=20
 
 [Service]
 User=fero
@@ -12,11 +15,13 @@ StateDirectoryMode=0750
 WorkingDirectory=/var/lib/fero
 EnvironmentFile=-/etc/default/fero
 ExecStart=/usr/bin/fero-server --dashboard $FERO_OPTIONS
-# The dashboard stops its servers itself and waits until every world is saved
-KillMode=mixed
+# Dashboard and servers get the signal together, the dashboard waits until every world is saved. If it crashes, its servers still save, and the next one starts them again
+KillMode=control-group
 TimeoutStopSec=120
 Restart=on-failure
 RestartSec=3
+# A wrong option does not get better by trying again
+RestartPreventExitStatus=2
 NoNewPrivileges=yes
 ProtectSystem=strict
 ProtectHome=yes

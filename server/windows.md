@@ -10,9 +10,18 @@ curl.exe -fL -o fero-server.exe https://github.com/brunzel/fero/releases/latest/
 .\fero-server.exe --dashboard
 ```
 
-Open `http://localhost:5170`. If Windows asks about the firewall, allow access on private networks. If Windows warns about an unknown publisher, choose "More info", then "Run anyway": the program is not signed.
+Open `http://localhost:5170`. If Windows asks about the firewall, allow access on private networks, or set the rule below before. If Windows warns about an unknown publisher, choose "More info", then "Run anyway": the program is not signed.
 
 Ctrl+C saves all worlds and stops the servers.
+
+## Firewall
+
+Windows remembers its permission for one program file. After an update the server runs from a folder of its own, so Windows asks again, and nobody can join until somebody clicks. This rule goes by the ports instead and also holds after updates. Set it before the first start, in a PowerShell opened as administrator:
+
+```powershell
+New-NetFirewallRule -DisplayName Fero -Direction Inbound -Protocol TCP -LocalPort 5170,"5179-5199" -Action Allow -Profile Private
+New-NetFirewallRule -DisplayName Fero -Direction Inbound -Protocol UDP -LocalPort 5177,5353 -Action Allow -Profile Private
+```
 
 ## Starting at login
 
@@ -28,7 +37,7 @@ To stop it, use "Stop everything" in the dashboard. That saves all worlds; endin
 
 ## Updating
 
-Click "Update" in the dashboard.
+Click "Update now" in the dashboard.
 
 ## Removing
 
@@ -38,5 +47,7 @@ Click "Stop everything" in the dashboard, then:
 Unregister-ScheduledTask -TaskName Fero -Confirm:$false
 Remove-Item $HOME\fero\fero-server.exe
 ```
+
+The firewall rule goes in a PowerShell opened as administrator: `Remove-NetFirewallRule -DisplayName Fero`.
 
 The worlds stay in the folder.

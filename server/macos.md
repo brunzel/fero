@@ -42,7 +42,7 @@ Restart: `launchctl kickstart -k gui/$(id -u)/fero`. The worlds are in `~/fero`.
 
 ## Updating
 
-Click "Update" in the dashboard.
+Click "Update now" in the dashboard.
 
 ## Removing
 
